@@ -1,0 +1,1 @@
+Una foto digital es una cuadrícula de pequeños puntos llamados píxeles. Cada píxel suele tener tres valores que indican la cantidad de Rojo, Verde y Azul (RGB). Al usar Python, accedes a esa matriz de números y le aplicas fórmulas matemáticas para cambiar colores, brillo, tamaño o aplicar filtros
